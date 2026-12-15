@@ -1,0 +1,1 @@
+import{t as I}from"./chunk-fXoE_GLe.js";import"./main-P6VRQOST.js";export{I as FirebaseTranslationsService};
